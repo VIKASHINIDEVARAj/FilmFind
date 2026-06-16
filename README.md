@@ -7,7 +7,7 @@
 
 A highly responsive, Netflix-inspired movie discovery application built using the MERN stack. FilmFind allows users to explore trending movies, search by genres, watch trailers, and manage their personal watchlists and favorites.
 
-🔗 **Live Demo:** [filmfind-pi.vercel.app]
+🔗 **Live Demo:** (filmfind-pi.vercel.app)
 
 ## ✨ Key Features
 
